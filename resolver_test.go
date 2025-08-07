@@ -55,6 +55,7 @@ func TestEnvarsFlagMultiple(t *testing.T) {
 		envMap{
 			"KONG_TEST1_1": "value1.1",
 			"KONG_TEST1_2": "value1.2",
+			"KONG_TEST2_1": "",
 			"KONG_TEST2_2": "value2.2",
 		},
 	)
